@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo-SignUp</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        .section-container{
+            display: flex;
+            height: 100vh;
+            justify-content: center;
+            align-items: center;
+            background-color: #274374;
+
+        }
+
+        .left{
+            width: 35%;
+            background-color: #ffffff;
+            height: 80%;
+            padding: 2rem;
+            
+        }
+
+        .right{
+            width: 35%;
+            background-color: #ffffff;
+            display:flex;
+            height: 80%;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 2rem;
+
+        }
+
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 100%;
+            padding-top: 2rem;
+        }
+
+        h1{
+            font-size: 2rem;
+            display: flex;
+            justify-content: flex-start;
+        }
+
+
+        .input-container{
+            display: flex;
+            /* justify-content: center; */
+            flex-direction: row;
+            height: 3rem;
+            align-items: center;
+            height: 3rem;
+            width: 100%;
+            border-style: solid;
+            gap: 2rem;
+            border-radius: 10px;
+        }
+
+        .input-container i{
+            padding-left: 1rem;
+        }
+
+        form input{
+            border:none;
+            width: 85%;
+            height: 90%;
+        }
+
+        label{
+            display: flex;
+            justify-content: flex-start;
+            height: 2rem;
+            align-items: center;
+            gap: 10px;
+        }
+
+        label input{
+            width: 2rem;
+            height: 2rem;
+        }
+
+        form button{
+            width: 50%;
+            height: 3rem;
+            border: none;
+            border-radius: 10px;
+            background-color: rgb(39, 67, 116, 0.9);
+        }
+
+        form button:hover{
+            background-color: rgb(39, 67, 116, 0.7);
+            cursor: pointer;
+        }
+
+        a{
+            text-decoration: none;
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <section class="section-container">
+
+        <div class="left">
+            <h2>this is left</h2>
+        </div>
+
+
+        <div class="right">
+            <h1>Sign Up</h1>
+            <form action="/">
+                <div class="input-container">
+                    <i class="fa-solid fa-user"></i>  
+                    <input type="text" placeholder="Enter first name">
+                </div>
+
+                <div class="input-container">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" placeholder="Enter Last Name">
+                </div>
+
+
+                <div class="input-container">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" placeholder="Enter Username">
+                </div>
+
+
+                <div class="input-container">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" placeholder="Enter Email">
+                </div>
+
+               <div class="input-container">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" placeholder="Enter Password">
+                </div>
+
+               <div class="input-container">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" placeholder="Confirm Password">
+                </div>
+
+                <label>
+                    <input type="checkbox"> I agree to all terms
+                </label>
+
+                <button type="submit" class="btn btn-primary">Register</button>
+
+                <p>Already have an account?<a href="Signin.html">Sign In</a> </p>
+            </form>
+        </div>
+    </section>
+
+    
+
+</body>
+</html>
